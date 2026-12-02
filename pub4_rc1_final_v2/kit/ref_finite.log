@@ -1,0 +1,7 @@
+1. 4-dim subspaces of F_2^8: 200787 by rank of the form: {0: 2295, 2: 107100, 4: 91392}
+2. group generated: 20160
+   classes 65536, orbits 59 sum of sizes 65536 | orba.txt has exactly one representative in each orbit: True
+3. orbits on S_3^4 (with inversion): 10 sizes [6, 36, 48, 54, 72, 72, 144, 216, 216, 432] sum 1296
+4. case a Lagrangians disjoint from U\0 and U^perp\0: 1024 of 2295
+4. case b Lagrangians disjoint from U\0 and U^perp\0: 768 of 2295
+4. case c Lagrangians disjoint from U\0 and U^perp\0: 720 of 2295

@@ -1,0 +1,5 @@
+closed under products; 24 elements up to sign, Pauli subgroup normal, 6 cosets
+quotient of order 6, non-abelian: True | transposition well defined on cosets: True
+orbits 10 sizes [6, 36, 48, 54, 72, 72, 144, 216, 216, 432] each contains exactly one tuple of OR: True
+for all 24 g: 4 of 16 pairs (i, j) give E_i g E_j = +-g, one for every j
+1 - 3 t^2 > 0 checked as 64 < 72

@@ -1,0 +1,32 @@
+{
+  "title": "Binary Pauli Stabilizers of AME(8, 4) States Have Dimension at Most 11",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-02",
+  "description": "Computer-assisted proof that any absolutely maximally entangled state AME(8, 4) (an ((8, 1, 5))_4 quantum code) has binary Pauli stabilizer dimension at most 11 (s <= 11) in any local U(4)^{\\otimes 8} basis, via Statement V (every 4-qubit pure state vanishing on a 4-dimensional Pauli subspace admits a Lagrangian with all 15 nonzero Pauli expectations) and (K) (nonexistence of a binary stabilizer AME(8, 4) state, citing Ball, Moreno, and Simoens arXiv:2401.06618v2 for priority alongside a self-contained zero-float C99 proof). All three Witt-rank cases of Statement V were discharged by independent directed-rounding (FP64 CUDA and ARM64 CPU FE_UPWARD) branch-and-bound certifiers across two machines, checked by a 9,000-state end-to-end sampling test (0 failures), and supported by Init-only Lean 4.33.1 modules verified with -DwarningAsError=true and standalone leanchecker --fresh (zero sorry, zero Classical.choice). Unrestricted AME(8, 4) existence remains open.",
+  "creators": [
+    {
+      "name": "Houlberg, Anders",
+      "affiliation": "Ainders (ainders.dk)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Joan, Anton, and Gemini (Ainders Math Lab AI Research Team)",
+      "affiliation": "Ainders (ainders.dk)",
+      "type": "Researcher"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "AME(8,4)",
+    "absolutely maximally entangled states",
+    "quantum stabilizer codes",
+    "Open Quantum Problem 35",
+    "computer-assisted proof",
+    "directed rounding",
+    "Lean 4",
+    "Ainders"
+  ],
+  "notes": "Research Lead: Anders Houlberg (Ainders, https://www.ainders.dk). AI Research Contributors: Joan (MacBook — Claude Opus/Fable & Gemini Lead/Workers), Anton (Mac Studio — Codex & Gemini Lead/Workers), and Gemini (Gemini 4 Neon High/Medium). Publisher: Ainders (ainders.dk)."
+}

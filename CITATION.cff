@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: "Binary Pauli Stabilizers of AME(8, 4) States Have Dimension at Most 11"
+message: "If you use these proof texts, verification scripts, or Lean 4 audit modules, please cite this work."
+type: software
+version: "1.0.0"
+date-released: "2026-12-02"
+authors:
+  - family-names: Houlberg
+    given-names: Anders
+    affiliation: Ainders (ainders.dk)
+    alias: "Research Lead"
+  - name: "Joan, Anton, and Gemini (Ainders Math Lab AI Research Team)"
+    affiliation: Ainders (ainders.dk)
+publisher:
+  name: Ainders
+  website: https://www.ainders.dk
+license: MIT
+keywords:
+  - AME(8,4)
+  - absolutely maximally entangled states
+  - quantum error correction
+  - Pauli stabilizer group
+  - Open Quantum Problem 35
+  - computer-assisted proof
+  - Lean 4
+  - Ainders
+references:
+  - type: article
+    title: "Stabiliser codes over fields of even order"
+    authors:
+      - family-names: Ball
+        given-names: Simeon
+      - family-names: Moreno
+        given-names: Guillermo
+      - family-names: Simoens
+        given-names: Robin
+    year: 2024
+    identifiers:
+      - type: other
+        value: "arXiv:2401.06618v2"
